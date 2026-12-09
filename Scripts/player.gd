@@ -37,13 +37,13 @@ func _physics_process(delta):
 	move_and_slide()
 	
 	# ANIMATIONS
-	if Input.is_action_just_pressed("forward"):
+	if Input.is_action_pressed("forward"):
 		animated_sprite.animation = "back"
-	elif Input.is_action_just_pressed("back"):
+	elif Input.is_action_pressed("back"):
 		animated_sprite.animation = "forward"
-	elif Input.is_action_just_pressed("left"):
+	elif Input.is_action_pressed("left"):
 		animated_sprite.animation = "left"
-	elif Input.is_action_just_pressed("right"):
+	elif Input.is_action_pressed("right"):
 		animated_sprite.animation = "right"
 	
 	if input_dir == Vector2.ZERO:

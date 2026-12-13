@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://cr51jpjmrdbsi"]
+
+[ext_resource type="Script" uid="uid://dfp5y3o126kle" path="res://Scripts/phone_menu.gd" id="1_1och7"]
+[ext_resource type="Texture2D" uid="uid://bf3a14vujpciv" path="res://Sprites/Phone/Phone_UI.png" id="2_bpi0q"]
+[ext_resource type="AudioStream" uid="uid://dy04njeoyrqmo" path="res://Audio/SoundEffects/Phone/Items.mp3" id="2_u8tnp"]
+[ext_resource type="AudioStream" uid="uid://bx43dddsdh11k" path="res://Audio/SoundEffects/Phone/Contacts.mp3" id="3_stj27"]
+[ext_resource type="SpriteFrames" uid="uid://cqo5rsr16lkq2" path="res://Resources/SpriteFrames/Phone/phone_options.tres" id="3_vmyb1"]
+[ext_resource type="AudioStream" uid="uid://35fafyhsrvr8" path="res://Audio/SoundEffects/Phone/Camera.mp3" id="4_ix48p"]
+[ext_resource type="AudioStream" uid="uid://d2dk8nl0oq55j" path="res://Audio/SoundEffects/Phone/Music.mp3" id="5_524vl"]
+[ext_resource type="AudioStream" uid="uid://bvbcvg4plsh5p" path="res://Audio/SoundEffects/Phone/RatRun.mp3" id="6_0fi7f"]
+[ext_resource type="AudioStream" uid="uid://03tub1n4l8en" path="res://Audio/SoundEffects/Phone/switch menu.mp3" id="7_stj27"]
+[ext_resource type="Theme" uid="uid://b7yxurixuh1kq" path="res://Resources/Themes/phone_theme.tres" id="10_ix48p"]
+
+[node name="PauseMenu" type="Control" unique_id=1810583078]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1och7")
+menu_activation_sounds = Array[AudioStream]([ExtResource("2_u8tnp"), ExtResource("3_stj27"), ExtResource("4_ix48p"), ExtResource("5_524vl"), ExtResource("6_0fi7f")])
+switch_menu_sound = ExtResource("7_stj27")
+
+[node name="Background" type="TextureRect" parent="." unique_id=748577016]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bpi0q")
+
+[node name="AnimatedMenuSprites" type="AnimatedSprite2D" parent="." unique_id=1188518224]
+position = Vector2(320, 192)
+scale = Vector2(2.0000002, 1.9999999)
+sprite_frames = ExtResource("3_vmyb1")
+animation = &"ITEMS"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1849394073]
+
+[node name="Label" type="Label" parent="." unique_id=320676957]
+layout_mode = 0
+offset_left = 257.0
+offset_top = 129.0
+offset_right = 383.0
+offset_bottom = 256.0
+theme = ExtResource("10_ix48p")

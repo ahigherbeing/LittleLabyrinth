@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://btml8uspbmacl"]
+
+[ext_resource type="Texture2D" uid="uid://bxw1m5uu7je4y" path="res://Sprites/Ratrun/bush_big.png" id="1_711d1"]
+[ext_resource type="PackedScene" uid="uid://brtfgwyy4p4yi" path="res://Scenes/RATRUN/Collectables/cherry.tscn" id="2_x2dwj"]
+
+[node name="LargeBush" type="Node2D" unique_id=98069556]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2101919201]
+position = Vector2(365, 183)
+texture = ExtResource("1_711d1")
+offset = Vector2(0, 0.5)
+
+[node name="Apple" parent="." unique_id=1703559794 instance=ExtResource("2_x2dwj")]
+position = Vector2(348, 191)
+
+[node name="Apple2" parent="." unique_id=1025757256 instance=ExtResource("2_x2dwj")]
+position = Vector2(380, 185)

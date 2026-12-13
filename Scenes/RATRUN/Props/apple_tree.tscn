@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cry74ltqsir0j"]
+
+[ext_resource type="Texture2D" uid="uid://bagg7plgodq0h" path="res://Sprites/Ratrun/tree.png" id="1_rulgm"]
+[ext_resource type="PackedScene" uid="uid://h745131q3xph" path="res://Scenes/RATRUN/Collectables/apple.tscn" id="2_tbb8f"]
+
+[node name="AppleTree" type="Node2D" unique_id=694799631]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1457151886]
+position = Vector2(365, 137)
+texture = ExtResource("1_rulgm")
+
+[node name="Apple" parent="." unique_id=1703559794 instance=ExtResource("2_tbb8f")]
+position = Vector2(345, 102)
+
+[node name="Apple2" parent="." unique_id=17886812 instance=ExtResource("2_tbb8f")]
+position = Vector2(382, 127)

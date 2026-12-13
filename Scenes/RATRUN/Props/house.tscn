@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://0agc0qr35xp0"]
+
+[ext_resource type="Texture2D" uid="uid://du4u2j71n4rpx" path="res://Sprites/Ratrun/house.png" id="1_jdg1j"]
+[ext_resource type="PackedScene" uid="uid://b5jaaysklrycu" path="res://Scenes/RATRUN/Collectables/pie.tscn" id="2_f6d2r"]
+
+[node name="House" type="Node2D" unique_id=2030537654]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=579328123]
+position = Vector2(400, 128)
+texture = ExtResource("1_jdg1j")
+
+[node name="Pie" parent="." unique_id=1703559794 instance=ExtResource("2_f6d2r")]
+position = Vector2(375, 115)

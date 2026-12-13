@@ -1,0 +1,6 @@
+[gd_resource type="Theme" format=3 uid="uid://b7yxurixuh1kq"]
+
+[ext_resource type="FontFile" uid="uid://csdhch2u0uwnt" path="res://Sprites/Phone/phone_font.png" id="1_12wpb"]
+
+[resource]
+Label/fonts/font = ExtResource("1_12wpb")

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dnbilea7gtgn2"]
 
 [ext_resource type="Script" uid="uid://chr76kytmwbh" path="res://Scripts/player.gd" id="1_cvnsp"]
-[ext_resource type="SpriteFrames" uid="uid://bmeebkf1c0k02" path="res://Resources/SpriteFrames/leo.tres" id="2_6t5aa"]
+[ext_resource type="SpriteFrames" uid="uid://bmeebkf1c0k02" path="res://Resources/SpriteFrames/Characters/leo.tres" id="2_6t5aa"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_vvsrl"]
 size = Vector3(0.31536865, 0.4569702, 0.31982422)

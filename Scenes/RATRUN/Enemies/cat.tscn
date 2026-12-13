@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://v6flfxq5e3tk"]
+
+[ext_resource type="SpriteFrames" uid="uid://dvsb461e2c41s" path="res://Resources/SpriteFrames/RATRUN/enemies.tres" id="1_1dalf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_18ayt"]
+size = Vector2(43, 34)
+
+[node name="CatScene" type="Node2D" unique_id=400859885]
+
+[node name="Cat" type="Area2D" parent="." unique_id=947085743 groups=["enemies"]]
+position = Vector2(326, 182)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Cat" unique_id=773174574]
+sprite_frames = ExtResource("1_1dalf")
+animation = &"cat"
+autoplay = "cat"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cat" unique_id=1222386922]
+position = Vector2(-4.5, 7)
+shape = SubResource("RectangleShape2D_18ayt")

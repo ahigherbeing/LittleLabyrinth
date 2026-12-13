@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://03tub1n4l8en"
+path="res://.godot/imported/switch menu.mp3-99f45a5928bb0e67c67e67ba3b1257a6.mp3str"
+
+[deps]
+
+source_file="res://Audio/SoundEffects/Phone/switch menu.mp3"
+dest_files=["res://.godot/imported/switch menu.mp3-99f45a5928bb0e67c67e67ba3b1257a6.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://c1j6qfrvasbpw"]
+
+[ext_resource type="Script" uid="uid://bamfsc7kfvjhy" path="res://Scripts/RATRUN/ratrun.gd" id="1_or802"]
+[ext_resource type="Texture2D" uid="uid://baerhuu7eimyq" path="res://Sprites/Ratrun/Background.png" id="1_xhjag"]
+[ext_resource type="Script" uid="uid://c87htfhubrjnd" path="res://Scripts/RATRUN/rat.gd" id="2_is1ic"]
+[ext_resource type="PackedScene" uid="uid://cry74ltqsir0j" path="res://Scenes/RATRUN/apple_tree.tscn" id="2_psw42"]
+[ext_resource type="PackedScene" uid="uid://g8iehnj23ybw" path="res://Scenes/RATRUN/car.tscn" id="3_1cnnm"]
+[ext_resource type="SpriteFrames" uid="uid://dx8yvis7imc2a" path="res://Resources/SpriteFrames/RATRUN/rat.tres" id="3_or802"]
+[ext_resource type="PackedScene" uid="uid://0agc0qr35xp0" path="res://Scenes/RATRUN/house.tscn" id="4_o01fw"]
+[ext_resource type="PackedScene" uid="uid://btml8uspbmacl" path="res://Scenes/RATRUN/large_bush.tscn" id="5_ass0l"]
+[ext_resource type="PackedScene" uid="uid://cgb4h4fpxaer5" path="res://Scenes/RATRUN/small_bush.tscn" id="6_xpho7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vvsrl"]
+size = Vector2(320, 49)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xa11k"]
+size = Vector2(22, 19)
+
+[node name="RATRUN" type="Node2D" unique_id=1056120259]
+script = ExtResource("1_or802")
+scenes = Array[PackedScene]([ExtResource("2_psw42"), ExtResource("3_1cnnm"), ExtResource("4_o01fw"), ExtResource("5_ass0l"), ExtResource("6_xpho7")])
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=143034579]
+position = Vector2(160, 128)
+zoom = Vector2(2, 2)
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1675337893]
+position = Vector2(160, 128)
+texture = ExtResource("1_xhjag")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Background" unique_id=1203123733]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Background/StaticBody2D" unique_id=537730145]
+position = Vector2(0, 103.5)
+shape = SubResource("RectangleShape2D_vvsrl")
+
+[node name="ScrollingLevel" type="Node2D" parent="." unique_id=526444672]
+
+[node name="ScoreUI" type="MarginContainer" parent="." unique_id=1107132727]
+modulate = Color(0.54901963, 0.8392157, 0.07058824, 1)
+offset_right = 320.0
+offset_bottom = 48.0
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="HighScoreDisplay" type="Label" parent="ScoreUI" unique_id=1920869984]
+layout_mode = 2
+text = "High Score: 0"
+
+[node name="CurrentScoreDisplay" type="Label" parent="ScoreUI" unique_id=1306007599]
+layout_mode = 2
+text = "Current Score: 0"
+horizontal_alignment = 2
+
+[node name="Rat" type="CharacterBody2D" parent="." unique_id=14763415]
+position = Vector2(41, 190)
+script = ExtResource("2_is1ic")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Rat" unique_id=1169685201]
+position = Vector2(0, 1)
+sprite_frames = ExtResource("3_or802")
+animation = &"walk"
+autoplay = "walk"
+frame_progress = 0.50010693
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Rat" unique_id=652483828]
+position = Vector2(12, 7.5)
+shape = SubResource("RectangleShape2D_xa11k")

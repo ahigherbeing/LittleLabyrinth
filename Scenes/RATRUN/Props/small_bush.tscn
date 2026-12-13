@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cgb4h4fpxaer5"]
+
+[ext_resource type="Texture2D" uid="uid://dpy54x8hjn8nm" path="res://Sprites/Ratrun/bush_small.png" id="1_sn2an"]
+
+[node name="SmallBush" type="Node2D" unique_id=501693114]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=796052667]
+position = Vector2(351, 188)
+texture = ExtResource("1_sn2an")
+offset = Vector2(0, 0.5)

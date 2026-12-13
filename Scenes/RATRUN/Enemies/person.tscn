@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bfpgcx8cmrmfp"]
+
+[ext_resource type="SpriteFrames" uid="uid://dvsb461e2c41s" path="res://Resources/SpriteFrames/RATRUN/enemies.tres" id="1_1bkqc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_18ayt"]
+size = Vector2(8, 51)
+
+[node name="PersonScene" type="Node2D" unique_id=400859885]
+
+[node name="Person" type="Area2D" parent="." unique_id=947085743 groups=["enemies"]]
+position = Vector2(326, 180)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Person" unique_id=773174574]
+sprite_frames = ExtResource("1_1bkqc")
+animation = &"person"
+autoplay = "person"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Person" unique_id=1222386922]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_18ayt")

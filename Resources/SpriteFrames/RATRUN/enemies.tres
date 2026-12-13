@@ -1,0 +1,65 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dvsb461e2c41s"]
+
+[ext_resource type="Texture2D" uid="uid://4cb21ey4b2e4" path="res://Sprites/Ratrun/bird.png" id="1_yprjy"]
+[ext_resource type="Texture2D" uid="uid://b4ufujmbth81p" path="res://Sprites/Ratrun/cat.png" id="2_dww08"]
+[ext_resource type="Texture2D" uid="uid://cywd0aq4aqcmn" path="res://Sprites/Ratrun/cube-o.png" id="3_1qj5j"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q7u1y"]
+atlas = ExtResource("1_yprjy")
+region = Rect2(0, 0, 29, 17)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ffx1d"]
+atlas = ExtResource("1_yprjy")
+region = Rect2(29, 0, 29, 17)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xdy2l"]
+atlas = ExtResource("2_dww08")
+region = Rect2(0, 0, 62, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3chmk"]
+atlas = ExtResource("2_dww08")
+region = Rect2(62, 0, 62, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_suprk"]
+atlas = ExtResource("3_1qj5j")
+region = Rect2(0, 0, 28, 54)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hm7ia"]
+atlas = ExtResource("3_1qj5j")
+region = Rect2(28, 0, 28, 54)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q7u1y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ffx1d")
+}],
+"loop": 1,
+"name": &"bird",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xdy2l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3chmk")
+}],
+"loop": 1,
+"name": &"cat",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_suprk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hm7ia")
+}],
+"loop": 1,
+"name": &"person",
+"speed": 5.0
+}]

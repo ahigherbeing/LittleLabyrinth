@@ -1,0 +1,25 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dx8yvis7imc2a"]
+
+[ext_resource type="Texture2D" uid="uid://cqeo512yvprse" path="res://Sprites/Ratrun/Rat.png" id="1_vroxp"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4axpe"]
+atlas = ExtResource("1_vroxp")
+region = Rect2(0, 0, 60, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1smua"]
+atlas = ExtResource("1_vroxp")
+region = Rect2(60, 0, 60, 32)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4axpe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1smua")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 4.0
+}]

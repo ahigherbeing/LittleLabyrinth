@@ -1,0 +1,125 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://crrcsdic6e8ok"]
+
+[ext_resource type="Texture2D" uid="uid://uwa1kttxng1y" path="res://Sprites/Ratrun/apple.png" id="1_1tn53"]
+[ext_resource type="Texture2D" uid="uid://cry02luafcco2" path="res://Sprites/Ratrun/cherry.png" id="2_8cn16"]
+[ext_resource type="Texture2D" uid="uid://dvc2t44lphgpp" path="res://Sprites/Ratrun/hotdog.png" id="3_qyelx"]
+[ext_resource type="Texture2D" uid="uid://celqfwjnoho3p" path="res://Sprites/Ratrun/pasta.png" id="4_02t6k"]
+[ext_resource type="Texture2D" uid="uid://bokjf6hmnrooh" path="res://Sprites/Ratrun/pie.png" id="5_btx6e"]
+[ext_resource type="Texture2D" uid="uid://cib4l06ai0sm2" path="res://Sprites/Ratrun/Sodypop.png" id="6_lfv52"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g7853"]
+atlas = ExtResource("1_1tn53")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mbimy"]
+atlas = ExtResource("1_1tn53")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c1jqy"]
+atlas = ExtResource("2_8cn16")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_agmwh"]
+atlas = ExtResource("2_8cn16")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4dxju"]
+atlas = ExtResource("3_qyelx")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5a4l1"]
+atlas = ExtResource("3_qyelx")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_au5a2"]
+atlas = ExtResource("4_02t6k")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dsed8"]
+atlas = ExtResource("4_02t6k")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kts5f"]
+atlas = ExtResource("5_btx6e")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_12ru2"]
+atlas = ExtResource("5_btx6e")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rl1w6"]
+atlas = ExtResource("6_lfv52")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8wnhi"]
+atlas = ExtResource("6_lfv52")
+region = Rect2(32, 0, 32, 32)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g7853")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mbimy")
+}],
+"loop": 1,
+"name": &"apple",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c1jqy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_agmwh")
+}],
+"loop": 1,
+"name": &"cherry",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4dxju")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5a4l1")
+}],
+"loop": 1,
+"name": &"hotdog",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_au5a2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dsed8")
+}],
+"loop": 1,
+"name": &"pasta",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kts5f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_12ru2")
+}],
+"loop": 1,
+"name": &"pie",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rl1w6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8wnhi")
+}],
+"loop": 1,
+"name": &"soda",
+"speed": 5.0
+}]

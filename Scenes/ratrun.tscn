@@ -22,6 +22,7 @@ size = Vector2(22, 19)
 [node name="RATRUN" type="Node2D" unique_id=1056120259]
 process_mode = 3
 script = ExtResource("1_or802")
+scene_spawn_frequency = 1.4
 scenes = Array[PackedScene]([ExtResource("2_psw42"), ExtResource("3_1cnnm"), ExtResource("4_o01fw"), ExtResource("5_ass0l"), ExtResource("6_xpho7"), ExtResource("7_1cnnm"), ExtResource("8_o01fw"), ExtResource("9_ass0l")])
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=143034579]

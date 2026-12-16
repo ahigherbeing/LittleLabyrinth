@@ -1,8 +1,8 @@
 extends Node2D
 
 @export var starting_speed : float = 1.0
-@export var speed_increase_rate : float = 0.01
-@export var max_speed : float = 8.0
+@export var speed_increase_rate : float = 0.005
+@export var max_speed : float = 7.0
 @export var scene_spawn_frequency : float = 2.0
 @export var scene_spawn_freq_range : float = 0.4
 @export var scene_deletion_x_position : int = -500
@@ -30,6 +30,8 @@ func _process(delta):
 		if scene_spawn_counter >= scene_spawn_frequency:
 			scene_spawn_counter = randf_range(-scene_spawn_freq_range, scene_spawn_freq_range)
 			spawn_random_scene()
+			if speed < max_speed:
+				speed += speed_increase_rate
 		for child in scrolling_level.get_children():
 			child.position.x -= speed
 			if child.position.x <= scene_deletion_x_position:

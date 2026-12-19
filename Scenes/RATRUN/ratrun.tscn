@@ -12,6 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://bfpgcx8cmrmfp" path="res://Scenes/RATRUN/Enemies/person.tscn" id="7_1cnnm"]
 [ext_resource type="PackedScene" uid="uid://v6flfxq5e3tk" path="res://Scenes/RATRUN/Enemies/cat.tscn" id="8_o01fw"]
 [ext_resource type="PackedScene" uid="uid://cvc6qkaxesfhj" path="res://Scenes/RATRUN/Enemies/bird.tscn" id="9_ass0l"]
+[ext_resource type="PackedScene" uid="uid://b0jghqkfuvknl" path="res://Scenes/RATRUN/title_screen.tscn" id="13_m2gfg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vvsrl"]
 size = Vector2(320, 49)
@@ -22,7 +23,6 @@ size = Vector2(22, 19)
 [node name="RATRUN" type="Node2D" unique_id=1056120259]
 process_mode = 3
 script = ExtResource("1_or802")
-scene_spawn_frequency = 1.4
 scenes = Array[PackedScene]([ExtResource("2_psw42"), ExtResource("3_1cnnm"), ExtResource("4_o01fw"), ExtResource("5_ass0l"), ExtResource("6_xpho7"), ExtResource("7_1cnnm"), ExtResource("8_o01fw"), ExtResource("9_ass0l")])
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=143034579]
@@ -60,6 +60,7 @@ text = "Current Score: 0"
 horizontal_alignment = 2
 
 [node name="Rat" type="CharacterBody2D" parent="." unique_id=14763415]
+process_mode = 4
 position = Vector2(41, 190)
 script = ExtResource("2_is1ic")
 
@@ -79,5 +80,7 @@ shape = SubResource("RectangleShape2D_xa11k")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Rat/Area2D" unique_id=238154000]
 position = Vector2(12, 7.5)
 shape = SubResource("RectangleShape2D_xa11k")
+
+[node name="TitleScreen" parent="." unique_id=349269802 instance=ExtResource("13_m2gfg")]
 
 [connection signal="area_entered" from="Rat/Area2D" to="Rat" method="_on_area_2d_area_entered"]

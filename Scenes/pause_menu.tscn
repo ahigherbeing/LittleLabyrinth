@@ -35,7 +35,7 @@ texture = ExtResource("2_bpi0q")
 position = Vector2(320, 192)
 scale = Vector2(2.0000002, 1.9999999)
 sprite_frames = ExtResource("3_vmyb1")
-animation = &"ITEMS"
+animation = &"RATRUN"
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1849394073]
 

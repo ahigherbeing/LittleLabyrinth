@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bfpgcx8cmrmfp"]
 
 [ext_resource type="SpriteFrames" uid="uid://dvsb461e2c41s" path="res://Resources/SpriteFrames/RATRUN/enemies.tres" id="1_1bkqc"]
+[ext_resource type="Script" uid="uid://cwvgeedai1i78" path="res://Scripts/RATRUN/person.gd" id="1_f50ol"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_18ayt"]
 size = Vector2(8, 51)
@@ -9,6 +10,7 @@ size = Vector2(8, 51)
 
 [node name="Person" type="Area2D" parent="." unique_id=947085743 groups=["enemies"]]
 position = Vector2(326, 180)
+script = ExtResource("1_f50ol")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Person" unique_id=773174574]
 sprite_frames = ExtResource("1_1bkqc")

@@ -3,7 +3,7 @@ extends Node2D
 @export var starting_speed : float = 1.0
 @export var speed_increase_rate : float = 0.005
 @export var max_speed : float = 7.0
-@export var scene_spawn_frequency : float = 2.0
+@export var scene_spawn_frequency : float = 1.4
 @export var scene_spawn_freq_range : float = 0.4
 @export var scene_deletion_x_position : int = -500
 @export var scenes : Array[PackedScene]
@@ -17,6 +17,7 @@ var scene_spawn_counter : float
 var highscore_display : Label
 var score_display : Label
 var game_over : bool = false
+var game_start : bool = false
 
 func _ready():
 	scrolling_level = get_node("ScrollingLevel")
@@ -25,7 +26,7 @@ func _ready():
 	speed = starting_speed
 
 func _process(delta):
-	if !game_over:
+	if !game_over and game_start:
 		scene_spawn_counter += delta * speed
 		if scene_spawn_counter >= scene_spawn_frequency:
 			scene_spawn_counter = randf_range(-scene_spawn_freq_range, scene_spawn_freq_range)
@@ -50,6 +51,9 @@ func spawn_random_scene():
 func add_score():
 	current_score += 100
 	score_display.text = "Current score: " + str(current_score)
+	if current_score > high_score:
+		high_score = current_score
+		highscore_display.text = "High score: " + str(high_score)
 
 
 func end_game():

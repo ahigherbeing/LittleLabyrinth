@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://cvc6qkaxesfhj"]
 
+[ext_resource type="Script" uid="uid://lnbtmx30hd68" path="res://Scripts/RATRUN/bird.gd" id="1_8u1ev"]
 [ext_resource type="SpriteFrames" uid="uid://dvsb461e2c41s" path="res://Resources/SpriteFrames/RATRUN/enemies.tres" id="1_241pc"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_18ayt"]
@@ -8,7 +9,8 @@ size = Vector2(20, 9)
 [node name="BirdScene" type="Node2D" unique_id=400859885]
 
 [node name="Bird" type="Area2D" parent="." unique_id=947085743 groups=["enemies"]]
-position = Vector2(326, 102)
+position = Vector2(326, 120)
+script = ExtResource("1_8u1ev")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Bird" unique_id=773174574]
 sprite_frames = ExtResource("1_241pc")

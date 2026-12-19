@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://dv6j0ybd26gxr"]
+
+[ext_resource type="SpriteFrames" uid="uid://8fipn3t0uxw1" path="res://Resources/SpriteFrames/char_speech_portrait_border.tres" id="1_3gjcu"]
+[ext_resource type="Texture2D" uid="uid://b1nq60f7qhxxv" path="res://Sprites/DialogueUI/Speech_box.png" id="2_ethgc"]
+[ext_resource type="Texture2D" uid="uid://ds4wcjjw82v4d" path="res://Sprites/DialogueUI/speech_arrow.png" id="3_xl4hb"]
+
+[node name="Dialogue" type="Control" unique_id=1927001496]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=850304747]
+position = Vector2(58, 174)
+sprite_frames = ExtResource("1_3gjcu")
+autoplay = "default"
+frame_progress = 0.65519786
+
+[node name="SpeechBox" type="TextureRect" parent="." unique_id=1990268059]
+layout_mode = 0
+offset_left = 21.0
+offset_top = 15.0
+offset_right = 309.0
+offset_bottom = 81.0
+texture = ExtResource("2_ethgc")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=520541578]
+layout_mode = 0
+offset_left = 45.0
+offset_top = 79.0
+offset_right = 85.0
+offset_bottom = 119.0
+texture = ExtResource("3_xl4hb")

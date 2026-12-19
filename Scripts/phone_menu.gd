@@ -64,4 +64,4 @@ func activate_menu():
 func _on_animated_menu_sprites_animation_finished():
 	if animated_menu_sprites.animation == "RATRUN":
 		get_tree().paused = false
-		get_tree().change_scene_to_file("res://Scenes/ratrun.tscn")
+		get_tree().change_scene_to_file("res://Scenes/RATRUN/ratrun.tscn")

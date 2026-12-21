@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://oa81l6my8f7i"]
+
+[ext_resource type="Script" uid="uid://dx56x4dveac5c" path="res://Scripts/dialogue_event.gd" id="1_thrhy"]
+[ext_resource type="PackedScene" uid="uid://6ff2rgio0o3o" path="res://Scenes/interaction_zone.tscn" id="2_qkntt"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_thrhy"]
+transparency = 1
+shading_mode = 0
+albedo_color = Color(1, 0, 1, 0.29411766)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_xa11k"]
+material = SubResource("StandardMaterial3D_thrhy")
+height = 1.0
+
+[node name="DialogueEvent" type="Node3D" unique_id=2066302508]
+script = ExtResource("1_thrhy")
+
+[node name="InteractionZone" parent="." unique_id=1596834000 instance=ExtResource("2_qkntt")]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=25172545]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_xa11k")

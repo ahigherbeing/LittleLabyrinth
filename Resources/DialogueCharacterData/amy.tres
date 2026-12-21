@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CharacterDialogueData" format=3 uid="uid://bhewe6ltst84n"]
+
+[ext_resource type="AudioStream" uid="uid://dwu80k75qymm5" path="res://Audio/SoundEffects/CharacterVoices/Amy/Amy_Text_1.mp3" id="1_t1xrf"]
+[ext_resource type="AudioStream" uid="uid://dwbhd6v0bve7x" path="res://Audio/SoundEffects/CharacterVoices/Amy/Amy_Text_2.mp3" id="2_womje"]
+[ext_resource type="AudioStream" uid="uid://dbmxgkbekmeuh" path="res://Audio/SoundEffects/CharacterVoices/Amy/Amy_Text_3.mp3" id="3_q46q3"]
+[ext_resource type="AudioStream" uid="uid://xiw13fuvxtge" path="res://Audio/SoundEffects/CharacterVoices/Amy/Amy_Text_4.mp3" id="4_brwgj"]
+[ext_resource type="Script" uid="uid://dwv01y711c27h" path="res://Resources/DialogueCharacterData/DialogueCharacterData.gd" id="5_6woce"]
+[ext_resource type="SpriteFrames" uid="uid://moa53m5ygakw" path="res://Resources/SpriteFrames/CharacterPortraits/amy_char_portrait.tres" id="6_oclon"]
+
+[resource]
+script = ExtResource("5_6woce")
+character_name = "Amy"
+sprite_frames = ExtResource("6_oclon")
+character_voice = Array[AudioStream]([ExtResource("1_t1xrf"), ExtResource("2_womje"), ExtResource("3_q46q3"), ExtResource("4_brwgj")])
+metadata/_custom_type_script = "uid://dwv01y711c27h"

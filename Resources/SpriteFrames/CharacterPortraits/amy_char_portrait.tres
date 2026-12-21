@@ -1,0 +1,49 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://moa53m5ygakw"]
+
+[ext_resource type="Texture2D" uid="uid://j4lmty4tua1e" path="res://Sprites/CharacterPortraits/amy_portrait.png" id="1_1trm0"]
+
+[resource]
+animations = [{
+"frames": [],
+"loop": 1,
+"name": &"angry",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"annoyed",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_1trm0")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"flustered",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"happy",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"sad",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"shocked",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"shy",
+"speed": 5.0
+}]

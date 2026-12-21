@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://cwvgeedai1i78" path="res://Scripts/RATRUN/person.gd" id="1_f50ol"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_18ayt"]
-size = Vector2(8, 51)
+size = Vector2(8, 50)
 
 [node name="PersonScene" type="Node2D" unique_id=400859885]
 
@@ -18,5 +18,5 @@ animation = &"person"
 autoplay = "person"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Person" unique_id=1222386922]
-position = Vector2(0, 0.5)
+position = Vector2(0, 1)
 shape = SubResource("RectangleShape2D_18ayt")

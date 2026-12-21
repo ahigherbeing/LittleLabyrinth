@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CharacterDialogueData" format=3 uid="uid://1hestcxoo24q"]
+
+[ext_resource type="AudioStream" uid="uid://duud43ytpxcyf" path="res://Audio/SoundEffects/CharacterVoices/Leo/Leo_Text_1.mp3" id="1_34kk2"]
+[ext_resource type="Script" uid="uid://dwv01y711c27h" path="res://Resources/DialogueCharacterData/DialogueCharacterData.gd" id="1_w62vy"]
+[ext_resource type="AudioStream" uid="uid://bbq8l4i2pw871" path="res://Audio/SoundEffects/CharacterVoices/Leo/Leo_Text_2.mp3" id="2_gri52"]
+[ext_resource type="SpriteFrames" uid="uid://evwnxnrj2cwx" path="res://Resources/SpriteFrames/CharacterPortraits/leo_char_portrait.tres" id="2_s6weh"]
+[ext_resource type="AudioStream" uid="uid://ctj2arksg3y5r" path="res://Audio/SoundEffects/CharacterVoices/Leo/Leo_Text_3.mp3" id="3_38m1e"]
+[ext_resource type="AudioStream" uid="uid://dtcnpf6j34fc2" path="res://Audio/SoundEffects/CharacterVoices/Leo/Leo_Text_4.mp3" id="4_ofc2c"]
+
+[resource]
+script = ExtResource("1_w62vy")
+character_name = "Leo"
+sprite_frames = ExtResource("2_s6weh")
+character_voice = Array[AudioStream]([ExtResource("1_34kk2"), ExtResource("2_gri52"), ExtResource("3_38m1e"), ExtResource("4_ofc2c")])
+metadata/_custom_type_script = "uid://dwv01y711c27h"

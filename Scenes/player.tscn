@@ -6,7 +6,7 @@
 [sub_resource type="BoxShape3D" id="BoxShape3D_vvsrl"]
 size = Vector3(0.31536865, 0.4569702, 0.31982422)
 
-[node name="Player" type="CharacterBody3D" unique_id=1881569674]
+[node name="Player" type="CharacterBody3D" unique_id=1881569674 groups=["player"]]
 script = ExtResource("1_cvnsp")
 
 [node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="." unique_id=1424171834]

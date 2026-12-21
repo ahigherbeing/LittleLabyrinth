@@ -1,18 +1,22 @@
 [gd_resource type="SpriteFrames" format=3 uid="uid://8fipn3t0uxw1"]
 
-[ext_resource type="Texture2D" uid="uid://lt2ool1awo38" path="res://Sprites/Dialogue_Box.png" id="1_tdhhy"]
+[ext_resource type="Texture2D" uid="uid://ckqkq612eqsae" path="res://Sprites/DialogueUI/moving_portaits.png" id="1_tdhhy"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_km8l2"]
 atlas = ExtResource("1_tdhhy")
-region = Rect2(0, 96, 96, 96)
+region = Rect2(0, 0, 96, 96)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_nr64d"]
 atlas = ExtResource("1_tdhhy")
-region = Rect2(96, 96, 96, 96)
+region = Rect2(96, 0, 96, 96)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_guo3p"]
 atlas = ExtResource("1_tdhhy")
-region = Rect2(192, 96, 96, 96)
+region = Rect2(192, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lhrw8"]
+atlas = ExtResource("1_tdhhy")
+region = Rect2(288, 0, 96, 96)
 
 [resource]
 animations = [{
@@ -25,6 +29,9 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_guo3p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lhrw8")
 }],
 "loop": 1,
 "name": &"default",

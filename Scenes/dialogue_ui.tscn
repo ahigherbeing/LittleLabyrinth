@@ -1,35 +1,63 @@
 [gd_scene format=3 uid="uid://dv6j0ybd26gxr"]
 
 [ext_resource type="SpriteFrames" uid="uid://8fipn3t0uxw1" path="res://Resources/SpriteFrames/char_speech_portrait_border.tres" id="1_3gjcu"]
+[ext_resource type="Script" uid="uid://cy20v6sj5gnna" path="res://Scripts/dialogue_ui.gd" id="1_xl4hb"]
 [ext_resource type="Texture2D" uid="uid://b1nq60f7qhxxv" path="res://Sprites/DialogueUI/Speech_box.png" id="2_ethgc"]
+[ext_resource type="Theme" uid="uid://w2orqelwkimn" path="res://Resources/Themes/dialogue_theme.tres" id="3_ethgc"]
 [ext_resource type="Texture2D" uid="uid://ds4wcjjw82v4d" path="res://Sprites/DialogueUI/speech_arrow.png" id="3_xl4hb"]
+[ext_resource type="SpriteFrames" uid="uid://evwnxnrj2cwx" path="res://Resources/SpriteFrames/CharacterPortraits/leo_char_portrait.tres" id="5_01l7h"]
 
-[node name="Dialogue" type="Control" unique_id=1927001496]
+[node name="Dialogue" type="Control" unique_id=1927001496 groups=["dialogue_ui"]]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=850304747]
-position = Vector2(58, 174)
-sprite_frames = ExtResource("1_3gjcu")
-autoplay = "default"
-frame_progress = 0.65519786
+scale = Vector2(2, 2)
+script = ExtResource("1_xl4hb")
 
 [node name="SpeechBox" type="TextureRect" parent="." unique_id=1990268059]
 layout_mode = 0
-offset_left = 21.0
-offset_top = 15.0
-offset_right = 309.0
-offset_bottom = 81.0
+offset_left = 16.0
+offset_top = 11.0
+offset_right = 304.0
+offset_bottom = 77.0
 texture = ExtResource("2_ethgc")
 
-[node name="TextureRect" type="TextureRect" parent="." unique_id=520541578]
-layout_mode = 0
-offset_left = 45.0
-offset_top = 79.0
-offset_right = 85.0
-offset_bottom = 119.0
+[node name="MarginContainer" type="MarginContainer" parent="SpeechBox" unique_id=602652608]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("3_ethgc")
+
+[node name="TextDisplay" type="RichTextLabel" parent="SpeechBox/MarginContainer" unique_id=53874796]
+layout_mode = 2
+theme = ExtResource("3_ethgc")
+text = "Hello, This is a test of the dialogue system!? 1234567890"
+scroll_active = false
+shortcut_keys_enabled = false
+justification_flags = 0
+
+[node name="CharPortraitBorder" type="AnimatedSprite2D" parent="." unique_id=850304747]
+position = Vector2(55, 166)
+sprite_frames = ExtResource("1_3gjcu")
+frame_progress = 0.65519786
+
+[node name="CharacterPortrait" type="AnimatedSprite2D" parent="CharPortraitBorder" unique_id=1078763378]
+position = Vector2(0, -5)
+sprite_frames = ExtResource("5_01l7h")
+
+[node name="DialogueArrow" type="TextureRect" parent="CharPortraitBorder" unique_id=520541578]
+offset_left = -20.0
+offset_top = -91.0
+offset_right = 20.0
+offset_bottom = -51.0
+pivot_offset = Vector2(0, 0.5)
 texture = ExtResource("3_xl4hb")
+
+[node name="VoicePlayer" type="AudioStreamPlayer" parent="." unique_id=1458919350]
+max_polyphony = 4

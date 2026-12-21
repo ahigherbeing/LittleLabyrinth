@@ -4,6 +4,9 @@
 [ext_resource type="Texture2D" uid="uid://c7kl1xfbvptm5" path="res://Textures/ground.png" id="3_fo5ed"]
 [ext_resource type="Texture2D" uid="uid://bxvn4xcg3c6po" path="res://Textures/brick_wall.png" id="4_8j60k"]
 [ext_resource type="PackedScene" uid="uid://cr51jpjmrdbsi" path="res://Scenes/pause_menu.tscn" id="4_fo5ed"]
+[ext_resource type="PackedScene" uid="uid://dv6j0ybd26gxr" path="res://Scenes/dialogue_ui.tscn" id="5_fo5ed"]
+[ext_resource type="PackedScene" uid="uid://oa81l6my8f7i" path="res://Scenes/dialogue_event.tscn" id="6_5ukr8"]
+[ext_resource type="Resource" uid="uid://dybuwpjdiqscw" path="res://Resources/Dialogue/test.tres" id="7_o06y3"]
 
 [sub_resource type="Environment" id="Environment_xa11k"]
 ambient_light_source = 2
@@ -78,3 +81,10 @@ process_mode = 3
 
 [node name="PauseMenu" parent="CanvasLayer" unique_id=1810583078 instance=ExtResource("4_fo5ed")]
 visible = false
+
+[node name="Dialogue" parent="CanvasLayer" unique_id=1927001496 instance=ExtResource("5_fo5ed")]
+visible = false
+
+[node name="DialogueEvent" parent="." unique_id=2066302508 instance=ExtResource("6_5ukr8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.954895, -0.005126953, 0.01953125)
+dialogue = ExtResource("7_o06y3")

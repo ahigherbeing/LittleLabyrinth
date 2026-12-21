@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Dialogue" format=3 uid="uid://dybuwpjdiqscw"]
+
+[ext_resource type="Resource" uid="uid://1hestcxoo24q" path="res://Resources/DialogueCharacterData/leo.tres" id="1_rt3vo"]
+[ext_resource type="Script" uid="uid://dyfr6d45bjsk8" path="res://Resources/Dialogue/Dialogue.gd" id="1_vt3yj"]
+[ext_resource type="Resource" uid="uid://bhewe6ltst84n" path="res://Resources/DialogueCharacterData/amy.tres" id="2_ox11i"]
+
+[resource]
+script = ExtResource("1_vt3yj")
+character_1 = ExtResource("1_rt3vo")
+character_2 = ExtResource("2_ox11i")
+dialogue_text = Array[String](["1AMY AMY, OPEN UP, I WANNA SHOW YOU SOMETHING!", "2Leo, you know you don't have to yell, knocking is enough.", "1Sorry, but look! I think I figured out how to make that potion you were talking about!", "The, uh, the one that, uh... wait, was it healing or poison...?", "2Definitely poison. What did you put in that thing?", "1Uh, some dirt, couple coins, hair oil, y'know potion stuff.", "2Leo, those things have nothing in common, remember, a good potion needs ingrediants that work together. ", "Maybe instead you could pair the dirt with stones or leaves, coins go well with jewels, and-", "Wait, did you use my hair oil?", "1Uh, I dunno, I found it under the sink.", "2That stuff is expensive Leo, how much did you use?", "1Oh, there wasn't much so I mixed it with water to-", "2LEO- please ask to use my things first!", "1... Sorry Amy, I didn't know it was yours", "2It's ok, now you know, just please ask next time about ingredients, I can help you pick out the right ones.", "1Ok...", "2Hey, speaking of ingredients,  go ahead and get yourself ready.", "I need to get some things for my next client."])
+metadata/_custom_type_script = "uid://dyfr6d45bjsk8"

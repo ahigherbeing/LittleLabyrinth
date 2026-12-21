@@ -1,0 +1,25 @@
+[remap]
+
+importer="font_data_image"
+type="FontFile"
+uid="uid://bnavtl3jt1x6h"
+path="res://.godot/imported/Dialogue_Font.png-52dbfbf0d21263e9152a825b762f5769.fontdata"
+
+[deps]
+
+source_file="res://Sprites/DialogueUI/Dialogue_Font.png"
+dest_files=["res://.godot/imported/Dialogue_Font.png-52dbfbf0d21263e9152a825b762f5769.fontdata"]
+
+[params]
+
+character_ranges=PackedStringArray("\'32\'", "\'65\'-\'90\'", "\'97\'-\'122\'", "\'49\'-57\'", "\'48\'", "\'44\'", "\'39\'", "\'46\'", "\'33\'", "\'63\'", "\'40\'-\'41\'", "\'92\'", "\'47\'", "\'45\'")
+kerning_pairs=PackedStringArray()
+columns=73
+rows=1
+image_margin=Rect2i(0, 0, 0, 0)
+character_margin=Rect2i(0, 0, 0, 0)
+ascent=0
+descent=0
+fallbacks=[]
+compress=true
+scaling_mode=2

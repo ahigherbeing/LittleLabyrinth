@@ -1,7 +1,7 @@
 extends Area2D
 
 
-@export var walk_speed : float = 10.0
+@export var walk_speed : float = 14.0
 
 var animated_sprite_2d : AnimatedSprite2D
 

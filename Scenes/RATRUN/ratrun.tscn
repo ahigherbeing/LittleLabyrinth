@@ -12,6 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://bfpgcx8cmrmfp" path="res://Scenes/RATRUN/Enemies/person.tscn" id="7_1cnnm"]
 [ext_resource type="PackedScene" uid="uid://v6flfxq5e3tk" path="res://Scenes/RATRUN/Enemies/cat.tscn" id="8_o01fw"]
 [ext_resource type="PackedScene" uid="uid://cvc6qkaxesfhj" path="res://Scenes/RATRUN/Enemies/bird.tscn" id="9_ass0l"]
+[ext_resource type="FontFile" uid="uid://bnavtl3jt1x6h" path="res://Sprites/DialogueUI/Dialogue_Font.png" id="11_ow0k1"]
 [ext_resource type="PackedScene" uid="uid://b0jghqkfuvknl" path="res://Scenes/RATRUN/title_screen.tscn" id="13_m2gfg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vvsrl"]
@@ -52,11 +53,13 @@ theme_override_constants/margin_bottom = 10
 
 [node name="HighScoreDisplay" type="Label" parent="ScoreUI" unique_id=1920869984]
 layout_mode = 2
-text = "High Score: 0"
+theme_override_fonts/font = ExtResource("11_ow0k1")
+text = "High Score 0"
 
 [node name="CurrentScoreDisplay" type="Label" parent="ScoreUI" unique_id=1306007599]
 layout_mode = 2
-text = "Current Score: 0"
+theme_override_fonts/font = ExtResource("11_ow0k1")
+text = "Current Score 0"
 horizontal_alignment = 2
 
 [node name="Rat" type="CharacterBody2D" parent="." unique_id=14763415]

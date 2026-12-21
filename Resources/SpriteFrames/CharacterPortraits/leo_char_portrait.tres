@@ -1,0 +1,53 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://evwnxnrj2cwx"]
+
+[ext_resource type="Texture2D" uid="uid://dpbyvks5ufvcn" path="res://Sprites/CharacterPortraits/Leo_Basic.png" id="1_5mhjk"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vmonu"]
+atlas = ExtResource("1_5mhjk")
+region = Rect2(0, 0, 64, 64)
+
+[resource]
+animations = [{
+"frames": [],
+"loop": 1,
+"name": &"angry",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"annoyed",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vmonu")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"flustered",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"happy",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"sad",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"shocked",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"shy",
+"speed": 5.0
+}]
